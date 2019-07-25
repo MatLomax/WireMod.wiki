@@ -1,5 +1,11 @@
 All logic gates, sensors, mathematical operators etc. are collectively referred to as `Devices`.
 
+Similar to the vanilla game's `Grand Design`, all functionality is granted by the `Electronics Manual` item, which consumes one `Microchip` item from the player inventory for each device placed.
+
+Placed devices do not interact with world tiles, so, much like with wires and actuators, devices can be placed anywhere with no restriction.
+
+Equipping and holding the `Electronics Manual` will open the devices menu UI and show all placed devices and wires.
+
 ## Pins
 Each device has any number of `Pins`, which are colour-coded as such:
 

@@ -8,7 +8,6 @@
 |In|1|bool|
 |Out|0|bool|
 
----
 ## OR Gate
 
 ![OR Gate](https://github.com/MatLomax/WireMod/blob/master/Images/OrGate.png?raw=true)

@@ -1,4 +1,4 @@
-### AND Gate
+## AND Gate
 
 ![AND Gate](https://github.com/MatLomax/WireMod/blob/master/Images/AndGate.png?raw=true)
 
@@ -8,7 +8,7 @@
 |In|1|bool|
 |Out|0|bool|
 
-### OR Gate
+## OR Gate
 
 ![OR Gate](https://github.com/MatLomax/WireMod/blob/master/Images/OrGate.png?raw=true)
 
@@ -18,7 +18,7 @@
 |In|1|bool|
 |Out|0|bool|
 
-### OR Gate
+## NOT Gate
 
 ![NOT Gate](https://github.com/MatLomax/WireMod/blob/master/Images/NotGate.png?raw=true)
 

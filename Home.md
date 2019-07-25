@@ -8,6 +8,7 @@ This wiki will contain details for all of the devices currently offered by WireM
 
 All logic gates, sensors, mathematical operators etc. are collectively referred to as `Devices`.
 
+### Pins
 Each device has any number of `Pins`, which are colour-coded as such:
 
 |Colour|Meaning|
@@ -16,6 +17,9 @@ Each device has any number of `Pins`, which are colour-coded as such:
 |Blue|Output|
 |Green|Filter|
 
+Each `Input` pin can be connected to only one `Output` pin, whereas an `Output` pin can be connected to any number of `Input` pins.
+
+### Wires
 Devices are connected together with `Wires`, but these are different from the pre-existing wires included in the Vanilla game.
 
 Wires are colour-coded by data type, as such:

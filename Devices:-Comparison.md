@@ -1,14 +1,35 @@
 ## Equals
 
-![Integer Constant](https://github.com/MatLomax/WireMod/blob/master/Images/NumberConstant.png?raw=true)
+![Equals](https://github.com/MatLomax/WireMod/blob/master/Images/Equals.png?raw=true)
 
 |I/O|Num|Type|
 |--|--|--|
-|Out|0|int|
-|Out|0|int|
+|In|0|int|
+|In|1|int|
+|Out|0|bool|
 
-### Additional
+Compares two integers and returns true if both are the same.
 
-Right-Click a placed device to set its value.
+## Less Than
 
-**STILL UNDER DEVELOPMENT**: For the time being, right-clicking an integer constant will increase its value by 10 to a maximum of 100.
+![Less Than](https://github.com/MatLomax/WireMod/blob/master/Images/LessThan.png?raw=true)
+
+|I/O|Num|Type|
+|--|--|--|
+|In|0|int|
+|In|1|int|
+|Out|0|bool|
+
+Compares two integers and returns true if the first is lesser than the second.
+
+## Greater Than
+
+![Greater Than](https://github.com/MatLomax/WireMod/blob/master/Images/GreaterThan.png?raw=true)
+
+|I/O|Num|Type|
+|--|--|--|
+|In|0|int|
+|In|1|int|
+|Out|0|bool|
+
+Compares two integers and returns true if the first is greater than the second.

@@ -8,6 +8,8 @@
 |In|1|bool|
 |Out|0|bool|
 
+Returns `True` if both inputs are `True`.
+
 ## OR Gate
 
 ![OR Gate](https://github.com/MatLomax/WireMod/blob/master/Images/OrGate.png?raw=true)
@@ -18,6 +20,8 @@
 |In|1|bool|
 |Out|0|bool|
 
+Returns `True` if either input is `True`.
+
 ## NOT Gate
 
 ![NOT Gate](https://github.com/MatLomax/WireMod/blob/master/Images/NotGate.png?raw=true)
@@ -26,3 +30,5 @@
 |--|--|--|
 |In|0|bool|
 |Out|0|bool|
+
+Returns the opposite of the input.

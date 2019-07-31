@@ -6,7 +6,7 @@ This wiki will contain details for all of the devices currently offered by WireM
 
 To start with, you'll need two items:
 
-* One `Electronics Manual`, crafted from 1 Book and 50 Wires at a Tinkerer's Workbench.
-* A stack of `Microchips`, crafted from 1 Wire, 1 Actuator and 1 Copper Coin at a Workbench.
+* One `Electronics Manual`, crafted from `1x Book` and `50x Wire` at a Tinkerer's Workbench.
+* A stack of `Microchips`, crafted from `1x Wire`, `1x Actuator` and `1x Copper Coin` at a Workbench.
 
 Start with **Basic Concepts** and go from there.

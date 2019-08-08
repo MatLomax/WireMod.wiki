@@ -1,5 +1,3 @@
-# Automatic door
-
 ![LookMaNoPressurePlates](https://github.com/MatLomax/WireMod/blob/master/Images/Wiki/LookMaNoPressurePlates.gif)
 
 ## Parts

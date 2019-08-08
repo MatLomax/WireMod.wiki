@@ -9,4 +9,5 @@
       <li><a href="https://github.com/MatLomax/WireMod/wiki/Devices:-Outputs">Outputs</a></li>
     </ul>
   </li>
+  <li><a href="https://github.com/MatLomax/WireMod/wiki/Examples">Examples</a></li>
 </ul>

@@ -8,7 +8,7 @@
 |In|1|bool|
 |Out|0|bool|
 
-Returns `True` if both inputs are `True`.
+Returns `True` if _both_ inputs are `True`.
 
 ## OR Gate
 
@@ -20,7 +20,7 @@ Returns `True` if both inputs are `True`.
 |In|1|bool|
 |Out|0|bool|
 
-Returns `True` if either input is `True`.
+Returns `True` if _either_ input is `True`.
 
 ## NOT Gate
 
@@ -31,4 +31,4 @@ Returns `True` if either input is `True`.
 |In|0|bool|
 |Out|0|bool|
 
-Returns the opposite of the input.
+Returns the _opposite_ of the input.

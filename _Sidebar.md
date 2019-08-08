@@ -8,7 +8,7 @@
       <li><a href="https://github.com/MatLomax/WireMod/wiki/Devices:-Comparison">Comparison</a></li>
       <li><a href="https://github.com/MatLomax/WireMod/wiki/Devices:-Outputs">Outputs</a>:
         <ul>
-          <li><a href="https://github.com/MatLomax/WireMod/wiki/Devices:-Flip-Flop-Output">Flip/Flop</a></li>
+          <li><a href="https://github.com/MatLomax/WireMod/wiki/Devices:-Flip-Flop">Flip/Flop</a></li>
           <li><a href="https://github.com/MatLomax/WireMod/wiki/Devices:-Trigger">Trigger</a></li>
         </ul>
       </li>

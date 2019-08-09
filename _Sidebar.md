@@ -14,5 +14,9 @@
       </li>
     </ul>
   </li>
-  <li><a href="https://github.com/MatLomax/WireMod/wiki/Examples">Examples</a></li>
+  <li>Examples
+    <ul>
+      <li><a href="https://github.com/MatLomax/WireMod/wiki/Automatic-Door">Automatic Door</a></li>
+    </ul>
+  </li>
 </ul>

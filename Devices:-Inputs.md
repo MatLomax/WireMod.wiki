@@ -1,5 +1,3 @@
-Constants are single-output devices that constantly output a user-defined value.
-
 # Boolean Constant
 
 ![Boolean Constant](https://github.com/MatLomax/WireMod/blob/master/Images/BooleanConstant.png?raw=true)
@@ -48,3 +46,18 @@ Right-Click to set a string value.
 ## Notes
 
 Right-Click to step between each possible value. White means no team.
+
+# Random Integer
+
+![RandomInt](https://github.com/MatLomax/WireMod/blob/master/Images/RandomInt.png?raw=true)
+
+|I/O|Num|Type|Name|
+|--|--|--|--|
+|In|0|bool|Trigger|
+|In|1|int|Min|
+|In|2|int|Max|
+|Out|0|int||
+
+## Notes
+
+Right-Click to generate a new value.

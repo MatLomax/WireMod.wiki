@@ -1,10 +1,16 @@
+## Introduction
+
 All logic gates, sensors, mathematical operators etc. are collectively referred to as `Devices`.
 
 Similar to the vanilla game's `Grand Design`, all functionality is granted by the `Electronics Manual` item, which consumes one `Microchip` item from the player inventory for each device placed.
 
-Placed devices do not interact with world tiles, so, much like with wires and actuators, devices can be placed anywhere with no restriction.
+* `Electronics Manual`, crafted from `1x Book` and `50x Wire` at a Tinkerer's Workbench.
+* `Microchip`, crafted from `1x Wire`, `1x Actuator` and `1x Copper Coin` at any Workbench.
 
 Equipping and holding the `Electronics Manual` will open the devices menu UI and show all placed devices and wires.
+
+Placed devices do not interact with world tiles, so, much like with wires and actuators, devices can be placed anywhere with no restriction.
+
 
 ## Pins
 Each device has any number of `Pins`, which are colour-coded as such:
@@ -34,7 +40,7 @@ Wires are colour-coded by data type, as such:
 |Yellow|Integer|
 |Blue|String|
 
-### Connecting
+### Connecting Wires
 
 To wire two devices together, select the `Wiring Tool` ![Wiring Tool](https://github.com/MatLomax/WireMod/blob/master/Images/Icons/WiringIcon.png) from the menu.
 

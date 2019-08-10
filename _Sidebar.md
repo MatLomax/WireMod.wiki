@@ -4,7 +4,8 @@
   <li><a href="https://github.com/MatLomax/WireMod/wiki/Menu">Menu</a></li>
   <li>Devices
     <ul>
-      <li><a href="https://github.com/MatLomax/WireMod/wiki/Devices:-Constants">Constants</a></li>
+      <li><a href="https://github.com/MatLomax/WireMod/wiki/Devices:-Inputs">Inputs</a></li>
+      <li><a href="https://github.com/MatLomax/WireMod/wiki/Devices:-Sensors">Sensors</a></li>
       <li><a href="https://github.com/MatLomax/WireMod/wiki/Devices:-Logic-Gates">Logic Gates</a></li>
       <li><a href="https://github.com/MatLomax/WireMod/wiki/Devices:-Maths">Maths</a></li>
       <li><a href="https://github.com/MatLomax/WireMod/wiki/Devices:-Comparison">Comparison</a></li>

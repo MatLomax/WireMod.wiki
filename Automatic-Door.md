@@ -1,4 +1,4 @@
-![LookMaNoPressurePlates](https://github.com/MatLomax/WireMod/blob/master/Images/Wiki/LookMaNoPressurePlates.gif)
+![AutoDoorAnimated](https://github.com/MatLomax/WireMod/blob/master/Images/Wiki/AutoDoorAnimated.gif)
 
 ## Parts
 * 1x Player Distance Sensor
@@ -17,4 +17,6 @@
 ## Notes
 
 The Player Distance Sensor can easily be replaced by or combined with an NPC Distance Sensor.
+
+Works equally well with actuated blocks.
 

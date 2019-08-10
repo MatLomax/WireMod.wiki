@@ -6,7 +6,7 @@ Applies a buff to Players/NPCs within a given radius.
 
 ## Pins
 
-|I/O|Num|Type|Name|
+|I/O|#|Type|Name|
 |--|--|--|--|
 |In|0|int|NPC ID|
 |In|1|int|Duration|

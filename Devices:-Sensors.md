@@ -2,7 +2,7 @@
 
 ![TimeSensor](https://github.com/MatLomax/WireMod/blob/master/Images/TimeSensor.png?raw=true)
 
-|I/O|Num|Type|Name|
+|I/O|#|Type|Name|
 |--|--|--|--|
 |Out|0|bool|Hours|
 |Out|1|bool|Minutes|
@@ -12,7 +12,7 @@
 
 ![PlayerDistanceSensor](https://github.com/MatLomax/WireMod/blob/master/Images/PlayerDistanceSensor.png?raw=true)
 
-|I/O|Num|Type|Name|
+|I/O|#|Type|Name|
 |--|--|--|--|
 |In|0|TeamColor|TeamColor Filter|
 |Out|0|int|Distance|
@@ -22,7 +22,7 @@
 
 ![NPCDistanceSensor](https://github.com/MatLomax/WireMod/blob/master/Images/NPCDistanceSensor.png?raw=true)
 
-|I/O|Num|Type|Name|
+|I/O|#|Type|Name|
 |--|--|--|--|
 |In|0|bool|Hostile Filter|
 |In|1|bool|TownNPC Filter|
@@ -33,7 +33,7 @@
 
 ![NPCCounter](https://github.com/MatLomax/WireMod/blob/master/Images/NPCCounter.png?raw=true)
 
-|I/O|Num|Type|Name|
+|I/O|#|Type|Name|
 |--|--|--|--|
 |In|0|int|Distance|
 |In|1|bool|Hostile Filter|

@@ -4,7 +4,7 @@
 * 1x Player Distance Sensor
 * 1x Constant Integer
 * 1x Less Than Comparison
-* 1x Flip/Flip Output
+* 1x Flip/Flop Output
 
 ## Connections
 * Player Distance Sensor (PinOut0) <=> Less Than (PinIn0)

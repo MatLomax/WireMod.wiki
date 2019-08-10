@@ -14,7 +14,7 @@ Right-Click to toggle value between `True` and `False`.
 
 # Integer Constant
 
-![Integer Constant](https://github.com/MatLomax/WireMod/blob/master/Images/NumberConstant.png?raw=true)
+![Integer Constant](https://github.com/MatLomax/WireMod/blob/master/Images/IntegerConstant.png?raw=true)
 
 |I/O|Num|Type|
 |--|--|--|

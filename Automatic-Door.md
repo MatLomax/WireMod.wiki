@@ -1,4 +1,4 @@
-![AutoDoorAnimated](https://github.com/MatLomax/WireMod/blob/master/Images/Wiki/AutoDoorAnimated.gif)
+![AutoDoorAnimated](https://user-images.githubusercontent.com/1562860/62822671-931dfc00-bb7e-11e9-97c0-0cbd09cba842.gif)
 
 ## Parts
 * 1x Player Distance Sensor
@@ -12,7 +12,7 @@
 * Less Than (PinOut0) <=> Flip/Flop (PinIn0)
 * Flip/Flop (PinOut1) <=> Door (USING VANILLA WIRE)
 
-![AutoDoor](https://github.com/MatLomax/WireMod/blob/master/Images/Wiki/AutoDoor.png)
+![AutoDoor](https://user-images.githubusercontent.com/1562860/62822662-77b2f100-bb7e-11e9-986e-1264f51e61e1.png)
 
 ## Notes
 

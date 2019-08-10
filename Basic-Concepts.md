@@ -36,7 +36,7 @@ Wires are colour-coded by data type, as such:
 
 ### Connecting
 
-To wire two devices together, select the `Wiring Tool` from the menu.
+To wire two devices together, select the `Wiring Tool` ![Wiring Tool](https://github.com/MatLomax/WireMod/blob/master/Images/Icons/WiringIcon.png) from the menu.
 
 Left Click on a pin to start connecting.
 

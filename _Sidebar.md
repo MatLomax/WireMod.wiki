@@ -1,19 +1,19 @@
 <ul>
     <li><a href="https://github.com/MatLomax/WireMod/wiki">Home</a></li>
     <li><a href="https://github.com/MatLomax/WireMod/wiki/Basic-Concepts">Basic Concepts</a></li>
-  <li>Devices:
+  <li>Devices
     <ul>
       <li><a href="https://github.com/MatLomax/WireMod/wiki/Devices:-Constants">Constants</a></li>
       <li><a href="https://github.com/MatLomax/WireMod/wiki/Devices:-Logic-Gates">Logic Gates</a></li>
       <li><a href="https://github.com/MatLomax/WireMod/wiki/Devices:-Maths">Maths</a></li>
       <li><a href="https://github.com/MatLomax/WireMod/wiki/Devices:-Comparison">Comparison</a></li>
-      <li><a href="https://github.com/MatLomax/WireMod/wiki/Devices:-Outputs">Outputs</a>:
+      <li><a href="https://github.com/MatLomax/WireMod/wiki/Devices:-Outputs">Outputs</a>
         <ul>
           <li><a href="https://github.com/MatLomax/WireMod/wiki/Devices:-Flip-Flop">Flip/Flop</a></li>
           <li><a href="https://github.com/MatLomax/WireMod/wiki/Devices:-Trigger">Trigger</a></li>
         </ul>
       </li>
-      <li>Experimental:
+      <li>Experimental
         <ul>
           <li><a href="https://github.com/MatLomax/WireMod/wiki/Devices:-Buffer">Buffer</a></li>
           <li><a href="https://github.com/MatLomax/WireMod/wiki/Devices:-Spawner">Spawner</a></li>
@@ -22,7 +22,7 @@
       </li>
     </ul>
   </li>
-  <li>Examples:
+  <li>Examples
     <ul>
       <li><a href="https://github.com/MatLomax/WireMod/wiki/Automatic-Door">Automatic Door</a></li>
     </ul>

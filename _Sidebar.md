@@ -26,6 +26,8 @@
   <li>Examples
     <ul>
       <li><a href="https://github.com/MatLomax/WireMod/wiki/Automatic-Door">Automatic Door</a></li>
+      <li><a href="https://github.com/MatLomax/WireMod/wiki/Examples:-Flaming-Bunny-Cannon">Flaming Bunny Cannon</a></li>
+      <li><a href="https://github.com/MatLomax/WireMod/wiki/Examples:-Mob-Trap-Room">Mob Trap Room</a></li>
     </ul>
   </li>
 </ul>

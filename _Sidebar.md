@@ -13,6 +13,13 @@
           <li><a href="https://github.com/MatLomax/WireMod/wiki/Devices:-Trigger">Trigger</a></li>
         </ul>
       </li>
+      <li>Experimental:
+        <ul>
+          <li><a href="https://github.com/MatLomax/WireMod/wiki/Devices:-Buffer">Buffer</a></li>
+          <li><a href="https://github.com/MatLomax/WireMod/wiki/Devices:-Spawner">Spawner</a></li>
+          <li><a href="https://github.com/MatLomax/WireMod/wiki/Devices:-Repulsor">Repulsor</a></li>
+        </ul>
+      </li>
     </ul>
   </li>
   <li>Examples:

@@ -38,7 +38,7 @@ Wires are colour-coded by data type, as such:
 
 To wire two devices together, select the `Wiring Tool` from the menu.
 
-Left click on a pin to start connecting.
+Left Click on a pin to start connecting.
 
 While connecting:
 * Right Click an empty space to cancel

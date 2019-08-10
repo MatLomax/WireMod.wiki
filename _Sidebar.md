@@ -1,6 +1,7 @@
 <ul>
-    <li><a href="https://github.com/MatLomax/WireMod/wiki">Home</a></li>
-    <li><a href="https://github.com/MatLomax/WireMod/wiki/Basic-Concepts">Basic Concepts</a></li>
+  <li><a href="https://github.com/MatLomax/WireMod/wiki">Home</a></li>
+  <li><a href="https://github.com/MatLomax/WireMod/wiki/Basic-Concepts">Basic Concepts</a></li>
+  <li><a href="https://github.com/MatLomax/WireMod/wiki/Menu">Menu</a></li>
   <li>Devices
     <ul>
       <li><a href="https://github.com/MatLomax/WireMod/wiki/Devices:-Constants">Constants</a></li>

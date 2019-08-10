@@ -8,6 +8,10 @@
 |Out|1|bool|Minutes|
 |Out|2|bool|Seconds|
 
+Basically just a glorified clock.
+
+Use in combination with a Modulo device and an Equals device to have recurring time-based triggers.
+
 # Player Distance Sensor
 
 ![PlayerDistanceSensor](https://github.com/MatLomax/WireMod/blob/master/Images/PlayerDistanceSensor.png?raw=true)
@@ -17,6 +21,8 @@
 |In|0|TeamColor|TeamColor Filter|
 |Out|0|int|Distance|
 |Out|1|string|Player Name|
+
+Outputs the distance and name of the nearest matching Player.
 
 # NPC Distance Sensor
 
@@ -28,6 +34,7 @@
 |In|1|bool|TownNPC Filter|
 |Out|0|int|Distance|
 
+Outputs the distance to the nearest matching NPC.
 
 # NPC Counter
 
@@ -40,4 +47,4 @@
 |In|2|bool|TownNPC Filter|
 |Out|0|int|Count|
 
-Returns the number of valid NPCs within a given radius.
+Outputs the number of matching NPCs within a given radius.

@@ -1,4 +1,4 @@
-The WireMod menu is visible when the player is holding an `Electronics Manual` (![](https://github.com/MatLomax/WireMod/blob/master/Items/ElectronicsManual.png)).
+The WireMod menu is visible when the player is holding an `Electronics Manual` ![](https://github.com/MatLomax/WireMod/blob/master/Items/ElectronicsManual.png)
 
 The top row comprises the wiring tools:
 

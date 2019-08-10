@@ -20,3 +20,4 @@ The Player Distance Sensor can easily be replaced by or combined with an NPC Dis
 
 Works equally well with actuated blocks.
 
+You can also add a Team Color Constant and connect it to the Player Distance Sensor to only open the door to players on a given team.

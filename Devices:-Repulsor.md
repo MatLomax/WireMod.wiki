@@ -9,8 +9,8 @@ Repels Players/NPCs away from the device.
 |I/O|Num|Type|Name|
 |--|--|--|--|
 |In|0|bool|Armed|
-|In|1|bool|Velocity|
-|In|2|bool|Distance|
+|In|1|int|Velocity|
+|In|2|int|Distance|
 
 ## Settings
 

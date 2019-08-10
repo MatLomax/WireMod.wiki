@@ -2,7 +2,7 @@
 
 ![Boolean Constant](https://github.com/MatLomax/WireMod/blob/master/Images/BooleanConstant.png?raw=true)
 
-|I/O|Num|Type|
+|I/O|#|Type|
 |--|--|--|
 |Out|0|bool|
 
@@ -14,7 +14,7 @@ Right-Click to toggle value between `True` and `False`.
 
 ![Integer Constant](https://github.com/MatLomax/WireMod/blob/master/Images/IntegerConstant.png?raw=true)
 
-|I/O|Num|Type|
+|I/O|#|Type|
 |--|--|--|
 |Out|0|int|
 
@@ -26,7 +26,7 @@ Right-Click to set an integer value.
 
 ![String Constant](https://github.com/MatLomax/WireMod/blob/master/Images/StringConstant.png?raw=true)
 
-|I/O|Num|Type|
+|I/O|#|Type|
 |--|--|--|
 |Out|0|string|
 
@@ -39,7 +39,7 @@ Right-Click to set a string value.
 
 ![Team Color Constant](https://github.com/MatLomax/WireMod/blob/master/Images/TeamColorConstant.png?raw=true)
 
-|I/O|Num|Type|
+|I/O|#|Type|
 |--|--|--|
 |Out|0|TeamColor|
 
@@ -51,7 +51,7 @@ Right-Click to step between each possible value. White means no team.
 
 ![RandomInt](https://github.com/MatLomax/WireMod/blob/master/Images/RandomInt.png?raw=true)
 
-|I/O|Num|Type|Name|
+|I/O|#|Type|Name|
 |--|--|--|--|
 |In|0|bool|Trigger|
 |In|1|int|Min|
@@ -59,5 +59,7 @@ Right-Click to step between each possible value. White means no team.
 |Out|0|int||
 
 ## Notes
+
+Returns a value between Min (inc) and Max (exc).
 
 Right-Click to generate a new value.

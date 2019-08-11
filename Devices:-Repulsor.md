@@ -18,6 +18,7 @@ Repels Players/NPCs away from the device.
 |--|--|
 |Players|Repels players|
 |NPCs|Repels NPCs|
+|All|Both of the above|
 
 ## Notes
 

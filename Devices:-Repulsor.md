@@ -1,5 +1,3 @@
-# Repulsor
-
 ![Repulsor](https://github.com/MatLomax/WireMod/blob/master/Images/Repulsor.png?raw=true)
 
 Repels Players/NPCs away from the device.

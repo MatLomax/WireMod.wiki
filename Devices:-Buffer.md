@@ -8,7 +8,7 @@ Applies a buff to Players/NPCs within a given radius.
 
 |I/O|#|Type|Name|
 |--|--|--|--|
-|In|0|int|NPC ID|
+|In|0|int|Buff ID|
 |In|1|int|Duration|
 |In|2|int|Distance|
 
